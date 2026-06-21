@@ -1,0 +1,1 @@
+-rw------- 1 sadra sadra 231 Apr 27 23:43 /home/sadra/exam_results/audit//hosts.bak
